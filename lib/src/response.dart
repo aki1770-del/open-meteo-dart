@@ -233,6 +233,7 @@ const Map<Unit, String> _unitsMap = {
   Unit.micrograms_per_cubic_metre: 'mcg/m³',
   Unit.miles_per_hour: 'mph',
   Unit.millimetre: 'mm',
+  Unit.parts_per_million: 'ppm',
   Unit.pascal: 'Pa',
   Unit.per_second: 'Hz',
   Unit.percentage: '%',

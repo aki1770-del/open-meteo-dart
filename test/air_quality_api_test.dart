@@ -92,6 +92,18 @@ void main() {
           expect(temperature, isNotNull);
           expect(temperature!.values, isNotEmpty);
         });
+        test('hourly carbon_dioxide carries its ppm unit', () async {
+          final result = await api.request(
+            locations: {
+              OpenMeteoLocation(latitude: latitude, longitude: longitude)
+            },
+            hourly: {AirQualityHourly.carbon_dioxide},
+          );
+          final co2 =
+              result.segments[0].hourlyData[AirQualityHourly.carbon_dioxide];
+          expect(co2, isNotNull);
+          expect(co2!.unit, 'ppm');
+        });
       });
     });
 
